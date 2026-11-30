@@ -1,0 +1,20 @@
+{
+  "name": "packaging",
+  "package": "packaging",
+  "version": "1.0.0",
+  "title": "مكتبة packaging — إدارة إصدارات الحزم وبياناتها الوصفية للغة APL",
+  "description": "إدارة إصدارات الحزم وبياناتها الوصفية. كلمات عربية للغة APL تلف حزمة packaging.",
+  "entry": "packaging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "packaging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "packaging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-packaging"
+}
