@@ -52,7 +52,6 @@ PACKAGING_FUNCS = {
     "باكيجنج_ليسينسيس_كانونيكاليز_ليسينس_يكسبريسيون": "packaging.licenses.canonicalize_license_expression",
     "باكيجنج_ليسينسيس_ينفاليد_ليسينس_يكسبريسيون": "packaging.licenses.InvalidLicenseExpression",
     "باكيجنج_ماركيرس_افتراضي_ينفيرونمينت": "packaging.markers.default_environment",
-    "باكيجنج_ماركيرس_فورمات_فول_فيرسيون": "packaging.markers.format_full_version",
     "باكيجنج_ماركيرس_ماركير": "packaging.markers.Marker",
     "باكيجنج_ماركيرس_ماركير_يفالوات": "packaging.markers.Marker.evaluate",
     "باكيجنج_ماركيرس_ونديفينيد_كومباريسون": "packaging.markers.UndefinedComparison",

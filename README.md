@@ -24,7 +24,7 @@ pip install packaging
 
 ## الكلمات اللي بتضيفها
 
-**71 عنصراً عربياً** (الدوال: 69، الثوابت: 2).
+**70 عنصراً عربياً** (الدوال: 68، الثوابت: 2).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -71,7 +71,6 @@ pip install packaging
 | `باكيجنج_ليسينسيس_كانونيكاليز_ليسينس_يكسبريسيون` | `packaging.licenses.canonicalize_license_expression` | دالة |
 | `باكيجنج_ليسينسيس_ينفاليد_ليسينس_يكسبريسيون` | `packaging.licenses.InvalidLicenseExpression` | دالة |
 | `باكيجنج_ماركيرس_افتراضي_ينفيرونمينت` | `packaging.markers.default_environment` | دالة |
-| `باكيجنج_ماركيرس_فورمات_فول_فيرسيون` | `packaging.markers.format_full_version` | دالة |
 | `باكيجنج_ماركيرس_ماركير` | `packaging.markers.Marker` | دالة |
 | `باكيجنج_ماركيرس_ماركير_يفالوات` | `packaging.markers.Marker.evaluate` | دالة |
 | `باكيجنج_ماركيرس_ونديفينيد_كومباريسون` | `packaging.markers.UndefinedComparison` | دالة |
